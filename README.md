@@ -165,6 +165,7 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 - [Coloring Fun](https://www.coloringfun.io/) - Coloring pages, color-by-number & dot-to-dot sheets
 - [Coloring Pages Story](https://coloringpagestory.com/) - Printable coloring and drawing activities 
 - [Coloring Sunny](https://coloringsunny.com/) - Coloring resource for children, families, teachers, and adults (account required for more than 2 downloads)
+- [Japan Konbini Tea Pocket Guide](https://github.com/carrabre/japan-konbini-tea-pocket-guide) - Free printable 1-page pocket card PDF & phone lock-screen PNG cheat sheet for decoding Japanese convenience-store bottled tea labels (CC BY 4.0, no account required)
 
 ### Credits 😍
 List of users who suggested new websites:
