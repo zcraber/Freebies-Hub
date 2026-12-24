@@ -165,6 +165,7 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 - [Coloring Fun](https://www.coloringfun.io/) - Coloring pages, color-by-number & dot-to-dot sheets
 - [Coloring Pages Story](https://coloringpagestory.com/) - Printable coloring and drawing activities 
 - [Coloring Sunny](https://coloringsunny.com/) - Coloring resource for children, families, teachers, and adults (account required for more than 2 downloads)
+- [Plandalf order forms](https://plandalf.com/tools/order-form-template) - Printable order forms with your own products and prices, as PDF or Word (no account needed)
 
 ### Credits 😍
 List of users who suggested new websites:
