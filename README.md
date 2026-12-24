@@ -7,6 +7,7 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 📌 ***Sometimes attributions are required. So make sure to check the license terms before using the items.***
 
 ## Multiple Freebies 🌐
+- [KaomojiCopy](https://kaomojicopy.org/) - FREE One-Tap Library of 1,054 Kaomoji, 703 Unicode Symbols, 90 Text Dividers & Kaomoji Maker (No Sign-Up)
 - [Mixkit](https://mixkit.co/) - FREE Images, Videos, Templates & Music
 - [Pikwizard](https://pikwizard.com/) - FREE Images & Videos
 - [FOCA](https://focastock.com/) - FREE Images, Videos & Templates
