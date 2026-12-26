@@ -136,6 +136,7 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 - [Retro Noise](https://github.com/darriagada/Retro-Noise) - FREE Animated Noise Textures
 
 ## FREE Music & Sound FX 🎶
+- [SoundboardTap](https://soundboardtap.com/) - FREE Browser-Local Soundboard & 376 Procedural Web Audio SFX Presets with 44.1kHz WAV Export (No Account Required)
 - [Free Music Archive](https://freemusicarchive.org/)
 - [Incomptech](https://incompetech.com/)
 - [m-operator](https://www.m-operator.com/)
