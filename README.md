@@ -107,6 +107,7 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 - [pixels.market](https://pixels.market/)
 - [SVGicons](https://svgicons.com/) - FREE Icon Sets
 - [noattributionicons](https://noattributionicons.com/) - FREE Color Icons (SVG & PNG), 3,700+ in 216 themed packs, no attribution or sign-up
+- [IconZebra](https://www.iconzebra.com/) - FREE SVG & PNG Icons, 23,366 from 14 open-source sets, free for personal & commercial use, no sign-up
 
 ## FREE Mockups, Placeholders, Templates etc 💻
 - [uilogos](https://uilogos.co/) - FREE Logo Placeholders
