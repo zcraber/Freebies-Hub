@@ -180,4 +180,3 @@ Feel free to make suggestions [here](https://github.com/zcraber/Freebies-Hub/iss
 
 ### Disclaimer 🔴
 I don't own any of these websites, and I'll not be liable for any damage you get by using the items listed as freebies. Make sure to check the license terms of the item and crosscheck to ensure it is truly a freebie and not infringing someone's copyright. If you're the owner of one of the websites listed here and would like to remove it, just let me know. 🙂
-[File For Freelance](https://freedl.pages.dev/) - FREE design elements, templates, freeware and code downloads (small number of premium items; 
