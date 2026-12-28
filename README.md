@@ -167,6 +167,7 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 - [Coloring Pages Story](https://coloringpagestory.com/) - Printable coloring and drawing activities 
 - [Coloring Sunny](https://coloringsunny.com/) - Coloring resource for children, families, teachers, and adults (account required for more than 2 downloads)
 - [Notebook Generator](https://www.notebookgenerator.com/en/) - Printable graph, dot grid, lined and handwriting paper, planners and calendars in any paper size (no sign-up)
+- [LabelPDF](https://labelpdf.app) - Free printable 1:1 vector PDF label templates (Avery-compatible 5160/5163/5167 & A4 L7160, 4x6 thermal shipping and mailing labels, Excel/CSV batch mailers) with 0.1 mm printer calibration (100% free, browser-local, no sign-up)
 
 ### Credits 😍
 List of users who suggested new websites:
