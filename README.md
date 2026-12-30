@@ -122,6 +122,8 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 - [UI Kits](https://www.pixeltrue.com/free-ui-kits) - FREE UI Kits
 - [8B Templates](https://8b.com/templates/) - FREE One-Page HTML Website Templates for Local Businesses (MIT)
 - [APPLORE iPhone Mockup](https://applore.app/iphone-mockup) - FREE iPhone Mockup Generator (No Sign-up, No Watermark)
+- [UKD Store Free Templates](https://store.usmankhairdin.com/collections/free-templates/) - FREE One-Page HTML/CSS/JS Website Templates with Live Demos (MIT)
+- [AppScreen](https://appscreen.pro) - FREE App Store & Google Play Screenshot Editor with iPhone and Android Device Frames, Captions and Backgrounds (No Sign-up)
 
 ## FREE Videos 📽
 - [Mazwai](https://mazwai.com/)
@@ -166,6 +168,7 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 - [Coloring Pages Story](https://coloringpagestory.com/) - Printable coloring and drawing activities 
 - [Coloring Sunny](https://coloringsunny.com/) - Coloring resource for children, families, teachers, and adults (account required for more than 2 downloads)
 - [Printable Calendar](https://bestlatestapps.com/tools/printable-calendar/) - Monthly and yearly calendars to print or save as PDF, with week numbers, holidays and moon phases
+- [Notebook Generator](https://www.notebookgenerator.com/en/) - Printable graph, dot grid, lined and handwriting paper, planners and calendars in any paper size (no sign-up)
 
 ### Credits 😍
 List of users who suggested new websites:
