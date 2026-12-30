@@ -61,6 +61,7 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 - [Decay Textures](https://github.com/darriagada/Decay-Textures) - FREE Grunge Textures
 - [3dicons](https://3dicons.co/) - FREE 3D Icons
 - [Woopicx](https://woopicx.com/collection/basic3d) - FREE AI-Generated 3D Icons
+- [Tanglement Low Poly City Pack](https://tanglement.ai/free-low-poly-city-pack/?utm_source=freebies-hub&utm_medium=directory&utm_campaign=visitors-1229) - FREE low poly 3D buildings and street props (.blend, .glb, .fbx)
 
 ## FREE Vectors 🎨
 - [Open Peeps](https://www.openpeeps.com/) - FREE Hand-drawn Vector Library
