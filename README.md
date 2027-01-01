@@ -149,6 +149,7 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 - [99Sounds](https://99sounds.org/cinematic-sound-effects/) - FREE Cinematic Sound Effects
 - [Soundza](https://soundza.com/) - FREE Sound Effects, Music Loops, Ambience & SFX Generator (Account Required)
 - [DailySounds](https://dailysounds.org/?ref=freebieshub) - FREE Sound Effects for Games, Videos & Podcasts (No Sign-up)
+- [cv.cm Soundboard](https://cv.cm/en/soundboard/) - FREE 28 Sound Effects as WAV: buzzers, air horn, drum roll, game sounds (no sign-up, no credit needed)
 
 ## FREE Fonts ✍🏼
 - [League of Movable Type](https://www.theleagueofmoveabletype.com/)
